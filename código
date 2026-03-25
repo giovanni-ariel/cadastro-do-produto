@@ -1,0 +1,35 @@
+/* cadastro do produto */
+/* importando java */
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        
+        
+        /* pedindo ao usuário que digite o nome do produto, para assim armazená-lo na variável produto e depois imprimi-lo logo em seguida */
+        System.out.println("Digite o nome do produto a ser cadastrado: ");
+        String produto = input.nextLine();
+        System.out.println("O produto cadastrado é: " + produto);
+        
+        
+        /* pedindo ao usuário que digite o preço do produo, para assim armazená-lo na variável produto e depois imprimi-lo logo em seguida */
+        System.out.println("Digite o preço do produto cadastrado: ");
+        double preco = input.nextDouble();
+        System.out.println("O preço do produto cadastrado é: " + preco);
+        
+        
+        
+        /* pedindo ao usuário que digite o código do produto, para assim armazená-lo na variável produto e depois imprimi-lo logo em seguida */
+        System.out.println("Digite o código do produto cadastrado: ");
+        int codigo = input.nextInt();
+        System.out.println("O código do produto cadastrado é: " + codigo);  
+        
+        System.out.println(" Ok. Cadastro realizado com sucesso! ");
+        
+        
+
+        /* fechamento do input */
+        input.close();
+    }
+}
